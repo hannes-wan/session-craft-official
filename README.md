@@ -13,15 +13,15 @@ Session Craft turns local audio into a focused practice session: separate the mi
 
 [Download Community Edition](https://hannes-software.com/session-craft/download/) · [Product guide](https://hannes-software.com/session-craft/) · [Help](https://hannes-software.com/session-craft/help/) · [Report a bug](https://github.com/hannes-wan/session-craft-official/issues/new?template=bug_report.yml)
 
-## Download Session Craft 0.1.11
+## Download Session Craft 0.2.0
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [session-craft-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.1.11/session-craft-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [session-craft-0.1.11-linux-x64.deb](https://github.com/hannes-wan/session-craft-official/releases/download/v0.1.11/session-craft-0.1.11-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [session-craft-0.1.11-linux-x64.rpm](https://github.com/hannes-wan/session-craft-official/releases/download/v0.1.11/session-craft-0.1.11-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| macOS universal | [session-craft-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.1.11/session-craft-0.1.11-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [session-craft-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.1.11/session-craft-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [session-craft-0.2.0-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.0/session-craft-0.2.0-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [session-craft-0.2.0-linux-x64.deb](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.0/session-craft-0.2.0-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [session-craft-0.2.0-linux-x64.rpm](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.0/session-craft-0.2.0-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [session-craft-0.2.0-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.0/session-craft-0.2.0-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [session-craft-0.2.0-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.0/session-craft-0.2.0-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/session-craft/download/).
 
@@ -53,6 +53,10 @@ Separate six local stems — vocals, drums, bass, guitar, keyboard, and other �
 ### Loop, tempo, pitch, and chords
 
 Set A/B loops on the waveform, slow a passage without losing pitch, transpose, detect BPM, and keep chord regions under the playhead.
+
+### Bundled DAW VST3 plugin
+
+Load SessionCraft.vst3 directly inside Reaper, Cubase, Ardour, Ableton Live, or Logic-compatible VST3 hosts with DAW transport sync, input monitor thru, bypass, and 26 automatable stem and master parameters.
 
 ### The source stays yours
 
@@ -86,6 +90,7 @@ Set A/B loops on the waveform, slow a passage without losing pitch, transpose, d
 - Speed and pitch control
 - A/B loop practice
 - Project save
+- Bundled DAW VST3 plugin (SessionCraft.vst3)
 
 Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 
@@ -93,15 +98,27 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Session workbench
 
-![Session workbench — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/workbench-overview-c30f7cbb3a.webp)
+![Session workbench — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/workbench-overview-0feed86a82.webp)
 
-Waveform, stems, chords, speed, pitch, and loop controls.
+Native studio workbench with OLED harmonic cockpit, synchronized chord/waveform timeline, 6-stem console, and practice deck.
 
-### Loop practice
+### Loop practice (Light studio)
 
-![Loop practice — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/loop-practice-961ee01123.webp)
+![Loop practice (Light studio) — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/loop-practice-6bf87de392.webp)
 
-Repeat a difficult region while slowing down without pitch loss.
+Zoomed A/B loop practice with independent speed and pitch control in crisp light studio mode.
+
+### DAW VST3 plugin
+
+![DAW VST3 plugin — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/vst3-plugin-7e2584d93d.webp)
+
+Bundled SessionCraft.vst3 plugin running inside your DAW with host transport sync, input monitor thru, bypass, and 26 automatable parameters.
+
+### Backing-track export
+
+![Backing-track export — Session Craft](https://hannes-software.com/assets/session-craft/screenshots/export-workflow-ac75993e06.webp)
+
+Export custom WAV or MP3 backing tracks with per-stem selection, active speed/pitch processing, and optional A/B loop trim.
 
 ## Local-first by design
 
