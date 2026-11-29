@@ -13,6 +13,16 @@ Session Craft turns local audio into a focused practice session: separate the mi
 
 [Download Community Edition](https://hannes-software.com/session-craft/download/) · [Product guide](https://hannes-software.com/session-craft/) · [Help](https://hannes-software.com/session-craft/help/) · [Report a bug](https://github.com/hannes-wan/session-craft-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Hear & See It Live — Zero Subscription, 100% Offline
+
+**Offline 6-stem separation, pitch-safe slowdown, A/B waveform loops, BPM/chord tracking, and bundled DAW VST3 plugin.**
+
+[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/session-craft/?utm_source=github&utm_medium=readme&utm_campaign=session-craft-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/session-craft/)
+
+[![session-craft desktop workbench](https://hannes-software.com/assets/session-craft/screenshots/workbench-overview-0feed86a82.webp)](https://hannes-software.com/watch/session-craft/?utm_source=github&utm_medium=readme&utm_campaign=session-craft-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Session Craft 0.2.0
 
 | Platform | Package | Use it when |
