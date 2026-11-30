@@ -20,6 +20,7 @@ Session Craft turns local songs into a focused offline practice workstation on W
 | Linux x64 (APPIMAGE) | [session-craft-0.2.1-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.1/session-craft-0.2.1-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [session-craft-0.2.1-linux-x64.deb](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.1/session-craft-0.2.1-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [session-craft-0.2.1-linux-x64.rpm](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.1/session-craft-0.2.1-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [session-craft-0.2.1-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.1/session-craft-0.2.1-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [session-craft-0.2.1-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.1/session-craft-0.2.1-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/session-craft/download/).

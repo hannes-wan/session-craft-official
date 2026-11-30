@@ -18,7 +18,7 @@ body:
     id: os
     attributes:
       label: Operating system
-      options: ["Windows 11", "Windows 10", "Linux (AppImage)", "Linux (DEB)", "Linux (RPM)", "Other"]
+      options: ["Windows 11", "Windows 10", "Linux (AppImage)", "Linux (DEB)", "Linux (RPM)", "macOS", "Other"]
     validations:
       required: true
   - type: textarea
