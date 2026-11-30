@@ -1,17 +1,17 @@
 # Session Craft
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/session-craft/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/session-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/session-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/session-craft/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/session-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/session-craft/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/session-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/session-craft/)
 
-> Separate six local stems, loop the hard phrase, change speed or pitch, and preserve the practice session without an upload.
+> Split local songs into stems, slow down tricky bars, and loop offline.
 
-Free Community Edition music practice app and stem separation workstation for private local songs, loops, speed, pitch, and six-stem rehearsal.
+Free Community Edition music practice app and DAW VST3 companion — local 6-stem separation, clean speed and pitch control, and A-B loops with no cloud uploads.
 
 Session Craft turns local songs into a focused offline practice workstation on Windows, macOS, and Linux: separate stems locally, follow the waveform, set A-B loops, shift speed or pitch, read the chord timeline, and export custom backing tracks—plus a bundled DAW VST3 plugin.
 
 **Session Craft Community Edition is free to download and use.** Local practice workflow with stem separation, speed and pitch control, loops, and project save.
 
-[Download Community Edition](https://hannes-software.com/session-craft/download/) · [Product guide](https://hannes-software.com/session-craft/) · [Help](https://hannes-software.com/session-craft/help/) · [Report a bug](https://github.com/hannes-wan/session-craft-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/session-craft/download/) · [Watch demo](https://hannes-software.com/watch/session-craft/) · [Product guide](https://hannes-software.com/session-craft/) · [Help](https://hannes-software.com/session-craft/help/) · [Report a bug](https://github.com/hannes-wan/session-craft-official/issues/new?template=bug_report.yml)
 
 ## Download Session Craft 0.2.1
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Session Craft exists
