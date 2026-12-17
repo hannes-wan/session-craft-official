@@ -1,9 +1,8 @@
 **Session Craft Community Edition is free to download and use.**
 
-Session Craft 0.2.4 · Import, listen and separate
+Stability and real-time DSP hardening for Session Craft offline HTDemucs stem separation, speed/pitch practice, and DAW plugin.
 
-- Tempo detection starts when you drop in a song. A single analysis finds both chords and key.
-- Fixed a drop in playback level after stem separation. Open Bus Forge from the master output to adjust the mix.
-- When you use Tab to focus a button in the close dialog, Ctrl+Enter no longer discards unsaved changes.
+- Hardened offline HTDemucs stem separation, phase-vocoder speed and pitch playback, loop markers, and chord detection with NaN/denormal guards and bounded WAV decoding.
+- Strengthened VST3 and Audio Unit host editor lifecycles, project persistence, and atomic backing-track export IO across Windows, macOS, and Linux.
 
 For features and platform downloads, see the official [Session Craft product page](https://hannes-software.com/session-craft/).

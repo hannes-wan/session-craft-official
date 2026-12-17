@@ -202,13 +202,13 @@ Unlike web-only splitters that force you to download six separate ZIP stems and 
 
 <div id="downloads"></div>
 
-## Download Session Craft 0.2.4
+## Download Session Craft 0.2.5
 
 Session Craft Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [session-craft-0.2.4-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.4/session-craft-0.2.4-linux-x64.AppImage) · 249.0 MiB
-- **macOS universal** [session-craft-0.2.4-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.4/session-craft-0.2.4-macos-universal.dmg) · 409.9 MiB
-- **Windows x64** [session-craft-0.2.4-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.4/session-craft-0.2.4-windows-x64-setup.exe) · 268.5 MiB
+- **Linux x64 (AppImage)** [session-craft-0.2.5-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.5/session-craft-0.2.5-linux-x64.AppImage) · 317.3 MiB
+- **macOS universal** [session-craft-0.2.5-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.5/session-craft-0.2.5-macos-universal.dmg) · 420.0 MiB
+- **Windows x64** [session-craft-0.2.5-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.5/session-craft-0.2.5-windows-x64-setup.exe) · 325.7 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/session-craft/download/)
 
