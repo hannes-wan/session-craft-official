@@ -1,8 +1,8 @@
 **Session Craft Community Edition is free to download and use.**
 
-Stability and real-time DSP hardening for Session Craft offline HTDemucs stem separation, speed/pitch practice, and DAW plugin.
+Session Craft 0.2.6 · More room for the six-channel mixer
 
-- Hardened offline HTDemucs stem separation, phase-vocoder speed and pitch playback, loop markers, and chord detection with NaN/denormal guards and bounded WAV decoding.
-- Strengthened VST3 and Audio Unit host editor lifecycles, project persistence, and atomic backing-track export IO across Windows, macOS, and Linux.
+- Adjust the level of each stem, mute it or listen to it solo in the built-in six-channel mixer. The direct installer includes only Session Craft’s own VST3 and, on macOS, its Audio Unit. Older projects retain their master effect settings. These settings stay inactive during playback and audio export.
+- The playback controls now share a background with the chord, tempo and position displays. The status bar blends into the mixer in light and dark themes.
 
 For features and platform downloads, see the official [Session Craft product page](https://hannes-software.com/session-craft/).
