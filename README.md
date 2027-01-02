@@ -13,13 +13,13 @@ Mute the vocals for karaoke or take out the drums to play along. Split a song in
 
 [Download Community Edition](https://hannes-software.com/session-craft/download/) · [Watch demo](https://hannes-software.com/watch/session-craft/) · [Product guide](https://hannes-software.com/session-craft/) · [Help](https://hannes-software.com/session-craft/help/) · [Report a bug](https://github.com/hannes-wan/session-craft-official/issues/new?template=bug_report.yml)
 
-## Download Session Craft 0.2.6
+## Download Session Craft 0.2.7
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [session-craft-0.2.6-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.6/session-craft-0.2.6-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [session-craft-0.2.6-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.6/session-craft-0.2.6-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [session-craft-0.2.6-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.6/session-craft-0.2.6-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [session-craft-0.2.7-linux-x64.AppImage](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.7/session-craft-0.2.7-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [session-craft-0.2.7-macos-universal.dmg](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.7/session-craft-0.2.7-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [session-craft-0.2.7-windows-x64-setup.exe](https://github.com/hannes-wan/session-craft-official/releases/download/v0.2.7/session-craft-0.2.7-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/session-craft/download/).
 
@@ -86,25 +86,25 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Six stem waveforms and an A/B loop
 
-![Six stem waveforms and an A/B loop — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/workbench-overview-4088172907.webp)
+![Six stem waveforms and an A/B loop — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/workbench-overview-79afcd5529.webp)
 
 Follow the chords above the six stems. The loop runs from 38 to 54 seconds at 85% speed, up two semitones.
 
 ### Loop practice (Light studio)
 
-![Loop practice (Light studio) — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/loop-practice-59bbcfa55d.webp)
+![Loop practice (Light studio) — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/loop-practice-d9484cab04.webp)
 
 Zoomed A/B loop practice with independent speed and pitch control in crisp light studio mode.
 
 ### Stem mixer in the VST3 plug-in
 
-![Stem mixer in the VST3 plug-in — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/vst3-plugin-fdc0def025.webp)
+![Stem mixer in the VST3 plug-in — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/vst3-plugin-4b5202498a.webp)
 
 Check the loop on the waveform and adjust each stem below. The guitar is muted here.
 
 ### WAV backing track without guitar
 
-![WAV backing track without guitar — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/export-workflow-8a206da617.webp)
+![WAV backing track without guitar — Session Craft](https://images.hannes-software.com/assets/session-craft/screenshots/export-workflow-4c12a431bf.webp)
 
 In Professional or Team, leave Guitar unchecked and export just the A/B loop with the other five stems.
 
@@ -117,7 +117,7 @@ Session Craft is a desktop workflow. Your working files stay on the machine unle
 - [Which stem splitter should you use for rehearsal?](https://hannes-software.com/session-craft/help/compare-offline-stem-splitters-and-slowdowners/)
 - [Save a practice mix and its stems](https://hannes-software.com/session-craft/help/overview/)
 - [Mute the vocals and sing with the original band](https://hannes-software.com/session-craft/help/quickstart/)
-- [How to remove bass from a song](https://hannes-software.com/session-craft/help/workflows/)
+- [Remove bass from a song and play along](https://hannes-software.com/session-craft/help/workflows/)
 
 ## Frequently asked questions
 
@@ -126,7 +126,7 @@ Session Craft is a desktop workflow. Your working files stay on the machine unle
 <details>
 <summary><strong>What's the difference between Session Craft and Moises or Amazing Slow Downer?</strong></summary>
 
-Session Craft processes recordings on your own computer. Play the full mix, solo a part or mute it and practise along. You can reopen the project without uploading your audio or signing up for a subscription.
+Session Craft is a desktop stem splitter for working on your own recordings. Separate a song on your computer, mute the part you’re learning and play along. Save the project with the fader settings you like. You can bring the original player back into the mix at the next rehearsal without uploading the file or paying a subscription.
 
 </details>
 
@@ -140,14 +140,14 @@ No. The product is designed as an offline desktop practice tool for local audio 
 <details>
 <summary><strong>Which files can I import?</strong></summary>
 
-Open a local MP3, WAV or FLAC file to separate the instruments. To continue a saved mix, open the .scraft project.
+Open a local MP3, WAV or FLAC file to separate the instruments. If you’ve already set the levels and loop points for rehearsal, open your saved .scraft project. Opening the original audio file starts a fresh session.
 
 </details>
 
 <details>
-<summary><strong>Who is Session Craft for?</strong></summary>
+<summary><strong>Can I practise bass with the original drummer?</strong></summary>
 
-To learn a bass line by ear, loop a few bars with the bass soloed. Then mute it and play along. You can practice offline. Website licenses need internet access for activation and periodic checks.
+If you’re learning a bass line by ear, set A a bar before the chorus and B just after the first downbeat. Solo Bass for one pass. Then turn solo off, mute Bass and play the pickup yourself. If some of the kick goes missing, bring Bass up a little until you can hear beat one. Practice works offline. Website licenses need an internet connection for activation and periodic checks.
 
 </details>
 
